@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Royal Odi - Full-Stack Engineer Portfolio showcasing web applications, backend systems, and UI engineering.">
+    <title>Royal Odi | Full-Stack Engineer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a href="#home" class="brand-mark">&lt;RoyalOdi /&gt;</a>
+            <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="hero">
+            <p class="hero-kicker">Hello, my name is</p>
+            <h1>Royal Odi</h1>
+            <p class="hero-role">Full-Stack Engineer &bull; <span id="typing-role">Web Architecture</span></p>
+            <p class="hero-summary">I design and engineer reliable web applications, clean APIs, and responsive user interfaces.</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am a Full-Stack Engineer passionate about building scalable web architectures, robust backend services with PHP/Node.js, and responsive, accessible frontend interfaces.</p>
+            <div class="about-stats">
+                <div class="stat-box"><strong>Full-Stack</strong><span>Frontend &amp; Backend</span></div>
+                <div class="stat-box"><strong>Clean Code</strong><span>Modular &amp; Tested</span></div>
+                <div class="stat-box"><strong>API-First</strong><span>REST &amp; Relational DB</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-groups">
+                <div class="skill-group">
+                    <h3>Frontend</h3>
+                    <div class="skills-container">
+                        <span class="skill">HTML5</span>
+                        <span class="skill">CSS3 / Grid</span>
+                        <span class="skill">JavaScript (ES6+)</span>
+                        <span class="skill">Bootstrap 5</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Backend &amp; Data</h3>
+                    <div class="skills-container">
+                        <span class="skill">PHP 8+ (PDO)</span>
+                        <span class="skill">Node.js</span>
+                        <span class="skill">MySQL</span>
+                        <span class="skill">SQLite</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Tools &amp; Workflow</h3>
+                    <div class="skills-container">
+                        <span class="skill">Git &amp; GitHub</span>
+                        <span class="skill">REST APIs</span>
+                        <span class="skill">Responsive UI</span>
+                        <span class="skill">Security Best Practices</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="project-filters" role="group" aria-label="Filter projects by stack">
+                <button type="button" class="filter-btn active" data-category="all">All</button>
+                <button type="button" class="filter-btn" data-category="frontend">Frontend</button>
+                <button type="button" class="filter-btn" data-category="fullstack">Full-Stack</button>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card" data-category="fullstack">
+                    <h3>Vehicle Marketplace</h3>
+                    <p>Full-stack PHP 8+ PDO automotive marketplace with role-based dashboards, CSRF protection, and MySQL/SQLite support.</p>
+                    <div class="project-tags"><span>PHP 8</span><span>PDO</span><span>SQLite / MySQL</span></div>
+                    <a href="https://github.com/royalodi/vehicle-marketplace" target="_blank" rel="noopener noreferrer" class="project-link">Repository <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card" data-category="frontend">
+                    <h3>GlobalCalendar</h3>
+                    <p>International public holiday planner with FullCalendar v5, live countdowns, multi-language UI, and iCal/CSV export.</p>
+                    <div class="project-tags"><span>JavaScript</span><span>FullCalendar</span><span>Nager.Date API</span></div>
+                    <a href="https://github.com/royalodi/global-calendar" target="_blank" rel="noopener noreferrer" class="project-link">Repository <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card" data-category="frontend">
+                    <h3>My Daily Dashboard</h3>
+                    <p>Customizable productivity workspace with SortableJS drag-and-drop widgets, Open-Meteo weather, and event calendar.</p>
+                    <div class="project-tags"><span>ES6+</span><span>SortableJS</span><span>LocalStorage</span></div>
+                    <a href="https://github.com/royalodi/my-daily-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">Repository <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="project-card" data-category="frontend">
+                    <h3>World Time View</h3>
+                    <p>Global timezone dashboard using Intl.DateTimeFormat with meeting-hour scrubber and live day/night indicators.</p>
+                    <div class="project-tags"><span>Intl API</span><span>CSS Grid</span><span>Dark Mode</span></div>
+                    <a href="https://github.com/royalodi/world-time-view" target="_blank" rel="noopener noreferrer" class="project-link">Repository <i class="fas fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p class="contact-lead">Have a project in mind or want to collaborate? Send a message below or reach out at <a href="mailto:royalodi.dev@gmail.com" class="email-link">royalodi.dev@gmail.com</a>.</p>
+            <form id="contact-form" novalidate>
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="footer-year">2026</span> Royal Odi. Built with clean HTML, CSS &amp; JavaScript.</p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" aria-label="Back to top">&uarr;</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
